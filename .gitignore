@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+
+data/app.db
+data/app.db-*
+data/thumbnails/*
+!data/thumbnails/.gitkeep
+data/models/*
+!data/models/.gitkeep
